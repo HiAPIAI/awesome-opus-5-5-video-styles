@@ -6,6 +6,12 @@
 
 English · [简体中文](README.zh-CN.md)
 
+</div>
+
+> **New · Built with HiAPI (Dec 16–24):** [Awesome GPT-6.3 (Astra) — 30+ real cases & prompts](https://github.com/HiAPIAI/awesome-gpt-6.3) (submit a project for $10–$60 in HiAPI credits) · [Install all HiAPI Agent Skills →](https://github.com/HiAPIAI/hiapi-skills) · [Try 130+ models on HiAPI →](https://hiapi.ai/en?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus-5-5-video-styles)
+
+<div align="center">
+
 <img src="assets/hero.jpg" width="100%" alt="styles">
 
 </div>
